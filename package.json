@@ -79,7 +79,7 @@
 		"typescript-eslint": "^8.37.0"
 	},
 	"prettier": "prettier-config-cretia",
-	"packageManager": "bun@1.2.18",
+	"packageManager": "bun@1.5.0",
 	"private": true,
 	"jest": {
 		"preset": "jest-expo",
