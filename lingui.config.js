@@ -1,4 +1,3 @@
-/* eslint-env node */
 /* eslint-disable no-undef */
 /** @type {import('@lingui/conf').LinguiConfig} */
 module.exports = {

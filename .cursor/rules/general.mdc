@@ -66,7 +66,7 @@ Follow conventional commits:
 
 ## Dependencies
 
-- **ALWAYS use bun** as the package manager (install with `npm install --global bun` if not available)
+- **ALWAYS use bun** as the package manager (see https://bun.sh if not available)
 - Always use `bun add` for adding dependencies
 - Prefer well-maintained packages with TypeScript support
 - Document why a dependency was added in the commit message
