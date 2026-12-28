@@ -188,9 +188,7 @@ export const utilityFunction = (param: Type): ReturnType => {
 ```typescript
 export const useCustomHook = (param: Type) => {
 	// Hook implementation
-	return {
-		/* return values */
-	}
+	return {/* return values */}
 }
 ```
 
